@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Attempt Tracker</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    #loginBtn {
+      padding: 20px 50px;
+      font-size: 24px;
+    }
+    #output {
+      margin-top: 20px;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <button id="loginBtn">Login</button>
+  <p id="output"></p>
+
+  <script>
+    let attempts = 0
+    document.getElementById("loginBtn").onclick = function () {
+      attempts++
+      document.getElementById("output").innerText = "Attempt " + attempts
+    }
+  </script>
+</body>
+</html>
